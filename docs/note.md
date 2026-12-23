@@ -1,5 +1,12 @@
 # 修炼笔记
 
+## **时间** : 2026-12-23
+
+**小记** :
+- 基于 DeepSeek Harness 开发了 Python + Lua 的精简底座，项目放到了 [dsh-lua-lite](https://github.com/gitByEOS/dsh-lua-lite)
+- Lua 管轮次、模型和工具，Python 只做嵌入和平台原语
+- 已经接入自己的项目，和策划协作开发，后续会继续迭代
+
 ## **时间** : 2026-11-26
 
 **小记** :

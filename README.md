@@ -14,25 +14,12 @@ AI交流群：**1105239118**，有新内容更新会在里边通知，也可以�
 
 ## 更新日记
 
-## **时间** : 2026-11-26
+## **时间** : 2026-12-23
 
 **小记** :
-- 升级 Mac Mini 上的语音转写，从 mlx-whisper 换成 Qwen3-ASR-0.6B
-- 项目放到了 [qwen3-asr-server](https://github.com/gitByEOS/qwen3-asr-server)，有兴趣可以看看
-- 以下是拿一段视频做的测试
-
-**性能** :
-- 视频时长：111.666 秒；文件大小：5.8 MB
-- 分段：23.0、29.8、29.2、27.0 秒
-- ffmpeg 预处理：0.574 秒；MLX 4-bit 推理：9.402 秒
-- 总耗时：9.982 秒；速度：11.19 倍实时；RTF：0.089
-- 第一段含模型冷加载：5.485 秒；后续约 30 秒分段：每段约 1.3 秒
-- 输出：671 字，415 次增量更新
-
-**仅有误识别** :
-- “赤金子” → “斥巨资”（视频咬字不清）
-- “这几根影视” → “自己的影音室”（视频吞字）
-- “玩金山花” → “玩健身环”（视频吞字）
+- 基于 DeepSeek Harness 开发了 Python + Lua 的精简底座，项目放到了 [dsh-lua-lite](https://github.com/gitByEOS/dsh-lua-lite)
+- Lua 管轮次、模型和工具，Python 只做嵌入和平台原语
+- 已经接入自己的项目，和策划协作开发，后续会继续迭代
 
 [往期小记](https://gitbyeos.github.io/open-part-skills/#notes)
 
@@ -189,6 +176,7 @@ qbot dashboard            # 3.进入界面，根据引导完成配置
 | [pngya](./tools/pngya/) | 浏览器内图片压缩 | [图片压缩](https://gitByEOS.github.io/open-part-skills/pngya/) |
 | [videoya](./tools/videoya/) | 浏览器内视频压缩 | [videoya](https://gitByEOS.github.io/open-part-skills/videoya/) |
 | [Clash](https://github.com/gitByEOS/Clash) | 个人增强版 Claude Code 启动器，增强Team和跨会话协作等多种功能 | [需要安装](https://github.com/gitByEOS/Clash#readme) |
+| [dsh-lua-lite](https://github.com/gitByEOS/dsh-lua-lite) | 基于 DeepSeek Harness 开发的 Python + Lua 精简底座 | [需要部署](https://github.com/gitByEOS/dsh-lua-lite) |
 | [FastRead](https://github.com/gitByEOS/FastRead) | 精选离线文字转语音，微软edge可选 | [需要下载](https://github.com/gitByEOS/FastRead/releases) |
 | [VideoCaptor](https://github.com/gitByEOS/VideoCaptor) | 从视频提取GIF，从录屏中截取动图 | [需要下载](https://github.com/gitByEOS/VideoCaptor/releases) |
 | [hy-mt-server](https://github.com/gitByEOS/hy-mt-server) | 离线启动腾讯 HY-MT 翻译模型 | [需要部署](https://github.com/gitByEOS/hy-mt-server) |
