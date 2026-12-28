@@ -14,12 +14,13 @@ AI交流群：**1105239118**，有新内容更新会在里边通知，也可以�
 
 ## 更新日记
 
-## **时间** : 2026-12-23
+## **时间** : 2026-12-28
 
 **小记** :
-- 基于 DeepSeek Harness 开发了 Python + Lua 的精简底座，项目放到了 [dsh-lua-lite](https://github.com/gitByEOS/dsh-lua-lite)
-- Lua 管轮次、模型和工具，Python 只做嵌入和平台原语
-- 已经接入自己的项目，和策划协作开发，后续会继续迭代
+- 新增 SKILL [hero](https://gitbyeos.github.io/open-part-skills/skill-matrix/dist/?item=hero)，类似bot的机制
+- 点人名后，从 `~/hero/*.md`(目录软链) 按标题定位角色卡，只加载命中的那一张，再按该卡扮演
+- 当大项目不同模块 Skill 叠加 Spec 过多时，把特定的文档和技能做一个二次封装，这样能有效提高 token 效率
+- 跨多项目维护也适用，把流程固定到一个角色卡内，能减少切项目后的开新会话重复输入
 
 [往期小记](https://gitbyeos.github.io/open-part-skills/#notes)
 
@@ -66,6 +67,7 @@ npx skills add https://github.com/gitByEOS/open-part-skills --skill <skill-name>
 
 | 技能 | 说明 | 版本 | 上次更新 |
 |------|------|------|----------|
+| [hero](./skills/hero/SKILL.md) | 按人名从 ~/hero 定位角色卡，只加载命中的那一张并按卡扮演 | 1.0.0 | 2026-12-28 |
 | [task-polling](./skills/task-polling/SKILL.md) | 以 docs/task.md 为唯一事实源，使用 /loop 逐个执行任务，记录初始 commit、每轮理解、改动目录与返工原因 | 1.1.0 | 2026-11-05 |
 | [switch-chat](./skills/switch-chat/SKILL.md) | 切换会话交接任务时使用，生成可快速编辑网页，让新会话能无缝继承工作 | 1.0.0 | 2026-05-19 |
 

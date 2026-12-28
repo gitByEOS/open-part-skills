@@ -148,6 +148,14 @@ const skills = sortSkills([
     "审",
   ),
   skill(
+    "skill-hero",
+    "Hero",
+    "hero",
+    "按人名从 ~/hero 定位角色卡，只加载命中的那一张并按卡扮演。",
+    "角",
+    "new",
+  ),
+  skill(
     "skill-holiday-of-12306",
     "Holiday Of 12306",
     "holiday-of-12306",
@@ -232,7 +240,6 @@ const skills = sortSkills([
     "speak-7d",
     "把工作事项的自由描述整理成固定文稿，再收成不带标签的白话。",
     "七",
-    "new",
   ),
   skill(
     "skill-teach-my-child",
