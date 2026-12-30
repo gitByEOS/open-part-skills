@@ -14,13 +14,17 @@ AI交流群：**1105239118**，有新内容更新会在里边通知，也可以�
 
 ## 更新日记
 
-## **时间** : 2026-12-28
+## **时间** : 2026-12-30
 
 **小记** :
-- 新增 SKILL [hero](https://gitbyeos.github.io/open-part-skills/skill-matrix/dist/?item=hero)，类似bot的机制
-- 点人名后，从 `~/hero/*.md`(目录软链) 按标题定位角色卡，只加载命中的那一张，再按该卡扮演
-- 当大项目不同模块 Skill 叠加 Spec 过多时，把特定的文档和技能做一个二次封装，这样能有效提高 token 效率
-- 跨多项目维护也适用，把流程固定到一个角色卡内，能减少切项目后的开新会话重复输入
+- 经常用的 [pidcat](https://github.com/gitByEOS/pidcat)，用 AI 做了一些优化
+- `pidcat` 是一款按包名筛选 Android 日志的工具，有非常好的查日志体验，标签和级别用颜色区分
+- 我这次补了一些功能： `-m` 按正则筛正文，更好的终端显示效果
+- 性能方面也从读取、筛选、配色、换行几个角度做了优化
+
+效果图：
+
+![pidcat 终端彩色日志效果](docs/images/pidcat-demo.png)
 
 [往期小记](https://gitbyeos.github.io/open-part-skills/#notes)
 
@@ -180,6 +184,7 @@ qbot dashboard            # 3.进入界面，根据引导完成配置
 | [Clash](https://github.com/gitByEOS/Clash) | 个人增强版 Claude Code 启动器，增强Team和跨会话协作等多种功能 | [需要安装](https://github.com/gitByEOS/Clash#readme) |
 | [dsh-lua-lite](https://github.com/gitByEOS/dsh-lua-lite) | 基于 DeepSeek Harness 开发的 Python + Lua 精简底座 | [需要部署](https://github.com/gitByEOS/dsh-lua-lite) |
 | [FastRead](https://github.com/gitByEOS/FastRead) | 精选离线文字转语音，微软edge可选 | [需要下载](https://github.com/gitByEOS/FastRead/releases) |
+| [pidcat](https://github.com/gitByEOS/pidcat) | 按包名筛选 Android 彩色日志，应用重启后自动跟踪新 PID | [pip安装](https://github.com/gitByEOS/pidcat#readme) |
 | [VideoCaptor](https://github.com/gitByEOS/VideoCaptor) | 从视频提取GIF，从录屏中截取动图 | [需要下载](https://github.com/gitByEOS/VideoCaptor/releases) |
 | [hy-mt-server](https://github.com/gitByEOS/hy-mt-server) | 离线启动腾讯 HY-MT 翻译模型 | [需要部署](https://github.com/gitByEOS/hy-mt-server) |
 | [qwen3-asr-server](https://github.com/gitByEOS/qwen3-asr-server) | 基于 Qwen3-ASR 的语音转写服务 | [需要部署](https://github.com/gitByEOS/qwen3-asr-server) |
