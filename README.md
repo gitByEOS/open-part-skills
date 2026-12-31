@@ -14,17 +14,16 @@ AI交流群：**1105239118**，有新内容更新会在里边通知，也可以�
 
 ## 更新日记
 
-## **时间** : 2026-12-30
+## **时间** : 2026-12-31
 
 **小记** :
-- 经常用的 [pidcat](https://github.com/gitByEOS/pidcat)，用 AI 做了一些优化
-- `pidcat` 是一款按包名筛选 Android 日志的工具，有非常好的查日志体验，标签和级别用颜色区分
-- 我这次补了一些功能： `-m` 按正则筛正文，更好的终端显示效果
-- 性能方面也从读取、筛选、配色、换行几个角度做了优化
+- [FastRead](https://github.com/gitByEOS/FastRead) 更新到 v0.2.0，换成 Mili-TTS，去掉了微软在线语音
+- 选中文字，按下快捷键直接朗读，中文语音在本机合成，无需联网
+- 默认语速 1.5×，快捷键改成 `Ctrl + `` 
 
 效果图：
 
-![pidcat 终端彩色日志效果](docs/images/pidcat-demo.png)
+![FastRead 朗读界面，支持音色选择、语速调整与快捷朗读](docs/images/fastread-demo.png)
 
 [往期小记](https://gitbyeos.github.io/open-part-skills/#notes)
 
@@ -183,7 +182,7 @@ qbot dashboard            # 3.进入界面，根据引导完成配置
 | [videoya](./tools/videoya/) | 浏览器内视频压缩 | [videoya](https://gitByEOS.github.io/open-part-skills/videoya/) |
 | [Clash](https://github.com/gitByEOS/Clash) | 个人增强版 Claude Code 启动器，增强Team和跨会话协作等多种功能 | [需要安装](https://github.com/gitByEOS/Clash#readme) |
 | [dsh-lua-lite](https://github.com/gitByEOS/dsh-lua-lite) | 基于 DeepSeek Harness 开发的 Python + Lua 精简底座 | [需要部署](https://github.com/gitByEOS/dsh-lua-lite) |
-| [FastRead](https://github.com/gitByEOS/FastRead) | 精选离线文字转语音，微软edge可选 | [需要下载](https://github.com/gitByEOS/FastRead/releases) |
+| [FastRead](https://github.com/gitByEOS/FastRead) | 选中即读的离线中文朗读，本机合成无需联网 | [需要下载](https://github.com/gitByEOS/FastRead/releases) |
 | [pidcat](https://github.com/gitByEOS/pidcat) | 按包名筛选 Android 彩色日志，应用重启后自动跟踪新 PID | [pip安装](https://github.com/gitByEOS/pidcat#readme) |
 | [VideoCaptor](https://github.com/gitByEOS/VideoCaptor) | 从视频提取GIF，从录屏中截取动图 | [需要下载](https://github.com/gitByEOS/VideoCaptor/releases) |
 | [hy-mt-server](https://github.com/gitByEOS/hy-mt-server) | 离线启动腾讯 HY-MT 翻译模型 | [需要部署](https://github.com/gitByEOS/hy-mt-server) |
